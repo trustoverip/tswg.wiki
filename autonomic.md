@@ -1,8 +1,8 @@
 ## Definition
-**Autonomic** - An Autonomic process, service or component is one that is autonomous and can operate without supervision and with a simple trigger (vs. API call)
+**Autonomic** - An autonomic process, service or component is one that is autonomous and can operate without supervision
 
 ## Examples
-* KERI key rotation
+* **KERI** key rotation
 * **Breathing** - While you can choose to consciously control your breathing (e.g., hold your breath, slow breathing), it is autonomic in that your autonomic nervous system will cause you to breathe without conscious action.
 
 ## Notes
