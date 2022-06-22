@@ -1,7 +1,8 @@
 ## Definition
-
+Autonomic - An Autonomic process, service or component is one that is autonomous and can operate without supervision and with a simple trigger (vs. API call)
 
 ## Examples
+Keri key rotation
 
 
 ## Notes
