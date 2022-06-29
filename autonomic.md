@@ -1,5 +1,5 @@
 ## Definition
-**Autonomic** - An autonomic process, service or component is one that is autonomous and can operate without supervision, but can be re-configured or overridden by an authorized 3rd party.
+An autonomic process, service or component is one that is autonomous and can operate without supervision, but can be re-configured or overridden by an authorized 3rd party.
 
 ## Examples
 * **KERI** key rotation
