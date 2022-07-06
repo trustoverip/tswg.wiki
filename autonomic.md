@@ -6,11 +6,9 @@ An autonomic process, service or component is one that is autonomous and can ope
 * **KERI** - similar to breathing, (PKI) key rotation for an identifier can be done automatically (on specified criteria), but also be triggered manually - leading to the KERI term - "autonomic identifier" or (AID).
 
 ## Notes
-![Intermediaries - Patient, Hospital, Researcher](https://user-images.githubusercontent.com/12633943/174920460-6cd67a26-02a3-493e-b02f-62e026d3537b.png)
-
 
 ## See Also
-
+<entry required for "autonomous"
 
 ## Tags
 
