@@ -11,6 +11,4 @@ An autonomic process, service or component is one that is autonomous and can ope
 <entry required for "autonomous"
 
 ## Tags
-#tswg
-
-* **#xxxx** 
+* #tswg
