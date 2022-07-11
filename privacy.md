@@ -13,6 +13,3 @@
  - [confidentiality](https://github.com/trustoverip/tswg/wiki/confidentiality)
 
 
-## Tags
-#tswg
-* **#hide** 
