@@ -43,4 +43,5 @@ The issue here is "loci/locus of control".
 ## See Also
 - [autonomy](https://github.com/trustoverip/tswg/wiki/autonomy)
 - [autonomic](https://github.com/trustoverip/tswg/wiki/autonomic)
+- [identifier vs identity](https://github.com/trustoverip/tswg/wiki/identifier-vs-identity)
 
