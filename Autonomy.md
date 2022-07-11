@@ -1,6 +1,6 @@
 ## Definition
 the quality or state of being self-governing. Variations for the ToIP Technical Architecture
- - Autonomic
+ - [autonomic](https://github.com/trustoverip/tswg/wiki/autonomic)
  - Autonomous
 
 #tswg
