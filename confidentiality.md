@@ -8,7 +8,5 @@ PII attributes or (sensitive) personal records
 
 
 ## See Also
+* [privacy](https://github.com/trustoverip/tswg/wiki/privacy)
 
-
-## Tags
-* #tswg
