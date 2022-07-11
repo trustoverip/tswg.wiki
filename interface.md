@@ -15,7 +15,7 @@ A **protocol** defines a standard request-response layer and a common transport.
 
 ## See Also
 - api
-- protocol
+- [protocol](https://github.com/trustoverip/tswg/wiki/protocol)
 
 
 ## Tags
