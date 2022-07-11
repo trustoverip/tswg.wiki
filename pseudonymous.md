@@ -1,7 +1,7 @@
 ## Definition
-**pseudonymous** - a name, term or descriptor (for a person or thing) that is different from their actual name
+**pseudonymous** - a name, term or descriptor (for an entity: person or thing) that is different from their actual name
 
-**pseudonymous identifier** - an identifier used (primarily for machine trust) that is not the same as the entity's name. A phone number is a pseudonymous identifier
+**pseudonymous identifier** - an identifier used (primarily for machine trust) that is not the same as the entity's actual name. A phone number is a pseudonymous identifier
 
 
 ## Examples
@@ -13,6 +13,3 @@
 ## See Also
 
 
-## Tags
-#tswg
-* **#hide** 
