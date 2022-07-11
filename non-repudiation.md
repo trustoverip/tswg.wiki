@@ -1,5 +1,5 @@
 ## Definition
-**non-repudiation** - _ToIP Ref Arch level definition requird_
+**non-repudiation** - _ToIP Ref Arch level definition required_
 
 
 ## Examples
