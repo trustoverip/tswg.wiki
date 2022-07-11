@@ -1,5 +1,5 @@
 ## Definition
-**non-repudiation** <need to look up a formal definition>
+**non-repudiation** - _ToIP Ref Arch level definition requird_
 
 
 ## Examples
@@ -10,5 +10,5 @@ A user (using a non-repudiable identifier they control) cannot deny (repudiate) 
 
 
 ## See Also
-- non-repudiable identifier
+- [non-repudiable identifier](https://github.com/trustoverip/tswg/wiki//non-repudiable-identifier)
 
