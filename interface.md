@@ -1,9 +1,7 @@
 ## Definition
 **interfaces** within the ToIP Stack between components include **apis** and **protocols**
 
-
 ## Examples
-
 
 ## Notes
 There are two common ways to hook a service user to a service provider:
@@ -18,6 +16,4 @@ A **protocol** defines a standard request-response layer and a common transport.
 - [protocol](https://github.com/trustoverip/tswg/wiki/protocol)
 
 
-## Tags
-#tswg
-* **#hide** 
+
