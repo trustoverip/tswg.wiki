@@ -1,9 +1,11 @@
 ## Definition
 To be able to act independently
 
-### Autonomic vs. Autonomous - Examples and Discussion
+## Notes 
 
-Enter the distinction between autonomic and autonomous computing, which is critical to understanding why SSI using ***autonomic*** self-certifying identifiers can provide end-to-end verifiability required for distributed systems vs. ODIC ***autonomous*** identifiers, which are centralized (with identity providers).
+**Autonomic vs. Autonomous**
+
+The distinction between **autonomic** and **autonomous* computing, is critical to understanding why SSI using **autonomic** self-certifying identifiers can provide end-to-end verifiability required for distributed systems vs. ODIC **autonomous** identifiers, which are centralized (with identity providers).
 
 An autonomic system is like he breathing which takes place whether you consciously choose to breathe or not. Breathing continues whether you are asleep or unconscious. So you can override the "hardwired/default" behaviour, but the default behaviour will resume once you stop directly thinking about it.
 
@@ -13,7 +15,7 @@ So autonomic and autonomous are both self-governing, but the difference is guara
 
 Autonomic means a self-governing system (without requiring outside control to operate, including (key, scoped) behaviour guaranteed to not allow outside control, including verification and possibly others), where autonomous merely means independent (which allows outside control/overrides and does not necessarily have default (guaranteed) default behaviour for verifiability, etc.).
 
-***Autonomic** identifier management (verifiability in particular) is required for distributed identity management.*
+* **Autonomic** identifier management (verifiability in particular) is required for distributed identity management.
 
 The bottom line is trust:
 
@@ -42,5 +44,3 @@ The issue here is "loci/locus of control".
 - [autonomy](https://github.com/trustoverip/tswg/wiki/autonomy)
 - [autonomic](https://github.com/trustoverip/tswg/wiki/autonomic)
 
-## Tags
-* #tswg
