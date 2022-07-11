@@ -3,7 +3,7 @@ An autonomic process, service or component is one that is autonomous and can ope
 
 ## Examples
 * **Breathing** - While you can choose to consciously control your breathing (e.g., hold your breath, slow breathing), it is autonomic in that your autonomic nervous system will regulate breathing without conscious action. This is in contrast to your somatic nervous system which you use for voluntary actions, such as walking, turning your head, etc.
-* **KERI** - similar to breathing, (PKI) key rotation for an identifier can be done automatically (on specified criteria), but also be triggered manually - leading to the KERI term - "autonomic identifier" or (AID).
+* **KERI** - KERI's approach to (PKI) key rotation for an identifier can be done automatically (on specified criteria), but also be triggered manually - leading to the KERI term - "autonomic identifier" or (AID).
 
 ## Notes
 
