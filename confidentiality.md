@@ -12,4 +12,3 @@ PII attributes or (sensitive) personal records
 
 ## Tags
 #tswg
-* **#hide** 
