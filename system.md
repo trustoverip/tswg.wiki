@@ -12,6 +12,3 @@
  - [service](https://github.com/trustoverip/tswg/wiki/service)
 
 
-## Tags
-#tswg
-* **#hide** 
