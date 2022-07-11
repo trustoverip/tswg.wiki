@@ -9,9 +9,6 @@
 
 
 ## See Also
- - non-repudiation
- - verifiability
+ - **[non-repudiation](https://github.com/trustoverip/tswg/wiki/non-repudiation)**
+ - **[verifiability](https://github.com/trustoverip/tswg/wiki/verifiability)**
 
-## Tags
-#tswg
-* **#hide** 
