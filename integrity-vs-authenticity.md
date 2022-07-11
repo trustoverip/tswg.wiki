@@ -11,6 +11,3 @@
 ## See Also
 
 
-## Tags
-#tswg
-* **#hide** 
