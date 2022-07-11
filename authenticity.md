@@ -13,4 +13,3 @@ authenticity (of an identity) is verifiable traceability to the service that pro
 
 ## Tags
 #tswg
-* **#hide** 
