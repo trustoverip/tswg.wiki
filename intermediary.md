@@ -3,8 +3,8 @@
 
 
 ## Examples
- - Layer 2 - Routers other network communications management components which support general internet traffic management
- - Layer 4 - "Data" intermediaries that act as data brokers for sources of data and access points for users of data
+ - Layer 2 (Peer to Peer Communications) - Routers other network communications management components which support general internet traffic management
+ - Layer 4 (Application Eco-System) - "Data" intermediaries that act as data brokers for sources of data and access points for users of data
 
 
 ## Notes
