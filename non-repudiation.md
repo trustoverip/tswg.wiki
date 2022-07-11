@@ -1,5 +1,5 @@
 ## Definition
-**non-repudiation** <need to look up a formal definition>>
+**non-repudiation** <need to look up a formal definition>
 
 
 ## Examples
