@@ -12,6 +12,3 @@ A user (using a non-repudiable identifier they control) cannot deny (repudiate) 
 ## See Also
 - non-repudiable identifier
 
-## Tags
-#tswg
-* **#hide** 
