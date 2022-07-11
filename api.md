@@ -1,5 +1,5 @@
 ## Definition
-An **api** (API) provides a library that you must link with to use the services. This tightly binds the client to the service. In contrast to protocols, api's tend to be simple to use.
+An **api** (Application Programming Interface) provides a library of methods for a service which are linked via a build of an application or service that includes the calling components and the API library. This tightly binds the client to the service. In contrast to protocols, APIs tend to be simple to use.
 
 ## Examples
 
