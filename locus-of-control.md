@@ -1,5 +1,5 @@
 ## Definition
-A Party or Actor has "locus of control" over an identifier (or other SSI component) if they fully control its' operations and portability
+A Party or Actor has "locus of control" over an identifier (or other SSI component) if they fully control its operations and portability
 
 ## Examples
  - Phone number portability. If you have the ability to unilaterally move your phone number to another provider, then you have "locus of control"
