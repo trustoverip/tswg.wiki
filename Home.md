@@ -4,6 +4,8 @@ The [tag](https://github.com/trustoverip/ctwg/wiki/tag) for this [scope](https:/
 
 The glossary produced by this wiki is here: https://trustoverip.github.io/tswg/glossary. NOTE: Hover any term in that glossary to copy its link.
 
+Authors notes on how to add terms, concepts and definitions to the wiki are in a google doc, [TSWG Wiki Author's Notes](https://docs.google.com/document/d/1CEzBd2d9H70A39BVbqmp5Y6-qjGOC8PP3p7bUOGG49g/edit?usp=share_link)
+
 This terms wiki should **not** include:
 
 * Any "bootstrap" terms about [terminology](https://github.com/trustoverip/ctwg/wiki/terminology) itself that are defined in the [General ToIP  terms wiki](https://github.com/trustoverip/toip/wiki/) (tag = #toip).
